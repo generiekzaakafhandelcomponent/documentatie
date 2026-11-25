@@ -1,5 +1,16 @@
 # Releases
 
+### GZAC Valtimo v13.56.0
+
+25 november 2026 - een nieuwe minor release met nieuwe functionaliteiten en bugfixes:
+
+* Externe plugins kunnen nu met elkaar samenwerken. Zo kan een plugin gebruikmaken van functionaliteiten die door een andere plugin worden aangeboden, zoals het genereren van een brief of het ophalen van gegevens. Beheerders bepalen welke plugins aan elkaar worden gekoppeld en kunnen de voortgang van langdurige verzoeken vanuit de beheeromgeving volgen en beheren.
+* Vanuit schermen van externe plugins kunnen gebruikers nu rechtstreeks een zaakdetailpagina openen, mits zij over de juiste toegangsrechten beschikken. Daarnaast past de weergave van pluginconfiguraties zich automatisch aan de hoeveelheid getoonde informatie aan.
+* Er zijn ook diverse problemen opgelost, waaronder: documenten kunnen met de juiste rechten worden bewerkt, ook wanneer deze een definitieve status hebben en de Documenten API dit ondersteunt. Formulieren die nog binnen processen worden gebruikt, kunnen niet meer worden verwijderd.&#x20;
+*   Daarnaast zijn verbeteringen doorgevoerd in de navigatie, de weergave van paginatitels, vertalingen en het openen van externe pluginpagina’s.
+
+
+
 ### GZAC Valtimo v13.55.0
 
 18 november 2026 - een nieuwe minor release met nieuwe functionaliteiten en bugfixes:
