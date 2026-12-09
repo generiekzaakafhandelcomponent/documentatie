@@ -1,5 +1,14 @@
 # Releases
 
+### GZAC Valtimo v13.57.0
+
+9 december 2026 - een nieuwe release met verbeteringen en bugfixes:
+
+* De configuratie van externe plugins is flexibeler gemaakt. Aanvullende pluginhost-adressen kunnen nu worden toegevoegd zonder de bestaande lijst met toegestane adressen te overschrijven.
+* Processen met een timer als startmoment kunnen nu automatisch een nieuwe zaak aanmaken, mits het proces hiervoor is geconfigureerd.
+* Daarnaast is een probleem opgelost waarbij de naam van het toegewezen team niet correct werd weergegeven in het zaaklogboek.
+* Tot slot zijn beveiligingsverbeteringen doorgevoerd rondom externe plugins. De controle op toegestane pluginhost-adressen is aangescherpt om te voorkomen dat gevoelige configuratiegegevens naar ongeautoriseerde systemen worden verstuurd.
+
 ### GZAC Valtimo v13.56.0
 
 25 november 2026 - een nieuwe minor release met nieuwe functionaliteiten en bugfixes:
