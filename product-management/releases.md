@@ -1,5 +1,20 @@
 # Releases
 
+### GZAC Valtimo v13.59.0
+
+23 december 2026 - een nieuwe release met verbeteringen en bugfixes:
+
+* Er zijn diverse problemen opgelost, waaronder: de audittrail van een zaak toont nu ook taak- en procesactiviteiten van gekoppelde building blocks, toegangsrechten worden vooraf gecontroleerd bij het wijzigen van een zaak en het starten van een proces, en zoekvelden worden correct geopend en opgeslagen.
+* Daarnaast worden de typen lijstkolommen en zoekvelden binnen zaakgroepen weergegeven in de gekozen taal. Afgeronde taken verdwijnen nu ook direct uit de takenlijst van andere gebruikers die dezelfde zaak geopend hebben.
+* Tot slot is een beveiligingsverbetering doorgevoerd rondom het importeren van externe pluginconfiguraties. Hiermee wordt ongeautoriseerde toegang tot serverinstellingen en bestanden voorkomen en wordt het versturen van verzoeken naar ongewenste adressen geblokkeerd.
+
+### GZAC Valtimo v13.58.0
+
+16 december 2026 - een nieuwe release met verbeteringen en bugfixes:
+
+* Gebruikers kunnen nu zelf bepalen of hun takenlijsten automatisch of handmatig worden vernieuwd. Deze voorkeur wordt per gebruiker opgeslagen en geldt voor alle takenlijsten. Bij handmatig vernieuwen is zichtbaar wanneer de lijst voor het laatst is bijgewerkt. Ook is het automatisch vernieuwen geoptimaliseerd, zodat meerdere taakwijzigingen in één keer worden verwerkt.
+* Daarnaast is een probleem opgelost waarbij specifieke gegevens uit een lijst niet correct konden worden gekoppeld aan een building block.
+
 ### GZAC Valtimo v13.57.0
 
 9 december 2026 - een nieuwe release met verbeteringen en bugfixes:
