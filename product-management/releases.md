@@ -1,5 +1,13 @@
 # Releases
 
+### GZAC Valtimo v13.60.0
+
+30 december 2026 - een nieuwe release met verbeteringen en bugfixes:
+
+* Er is een nieuwe Document preview-formuliercomponent toegevoegd waarmee gebruikers documenten direct binnen een taakformulier kunnen bekijken. PDF-bestanden en afbeeldingen worden in het formulier weergegeven, terwijl andere bestandstypen in een nieuw tabblad kunnen worden geopend.
+* De zoekmogelijkheden binnen de takenlijst zijn uitgebreid. Taken kunnen nu ook worden gezocht op de volledige naam van de toegewezen behandelaar.
+* Er zijn ook diverse problemen opgelost, waaronder: taakgegevens worden na een zaakmigratie correct opgeslagen in de bijbehorende building blocks, datumvelden behouden hun leesbare weergave, sortering op datum houdt ook rekening met het tijdstip en vaste zoekopties in dropdownlijsten worden correct meegenomen bij het exporteren en importeren van zaakdefinities. Daarnaast is een probleem opgelost waarbij de zoekknop binnen IKO onterecht geblokkeerd bleef.
+
 ### GZAC Valtimo v13.59.0
 
 23 december 2026 - een nieuwe release met verbeteringen en bugfixes:
